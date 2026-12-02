@@ -144,7 +144,7 @@ $users = _check_datauserid($user['id']);
 
   $k = 0; // Вспомогательный счётчик для перехода на новые строки
   $b = 0;
-  echo "<table>\n"; // Начинаем таблицу
+  echo "<table style=\"border-spacing:10px;\">\n"; // Начинаем таблицу
   for ($i = ($p-1)*$page; $i < $p*$page; $i++) { // Перебираем все файлы
 
       if($count == $i) $b = 1;
@@ -153,9 +153,9 @@ $users = _check_datauserid($user['id']);
       if ($k % $cols == 0) echo "<tr heigth='$cellh'>\n"; // Добавляем новую строку
       $gender = $persons[$i][$fldSEX];
       // Начинаем столбец
-      if($gender=='1') {echo "<td bgcolor='#00ffff' width='$cellw' heigth='$cellh'>";}
-      else if($gender=='2') {echo "<td bgcolor='#ffc0cb' width='$cellw' heigth='$cellh'>";}
-      else {echo "<td width='$cellw' heigth='$cellh'>";}
+      if($gender=='1') {echo "<td style=\"border-radius:20px;text-align:center;vertical-align:top;\" bgcolor='#00ffff' width='$cellw' heigth='$cellh'>";}
+      else if($gender=='2') {echo "<td style=\"border-radius:20px;text-align:center;vertical-align:top;\" bgcolor='#ffc0cb' width='$cellw' heigth='$cellh'>";}
+      else {echo "<td style=\"border-radius:20px;text-align:center;vertical-align:top;\" width='$cellw' heigth='$cellh'>";}
 
       $inx = $persons[$i][$fldINX];
       $id = $persons[$i][$fldID];
@@ -173,9 +173,9 @@ $users = _check_datauserid($user['id']);
       echo "<a href=?do=cperson&id=".$id."&go=1>";
       if(!empty($persons[$i][$fldICON])){
         if(!empty($persons[$i][$fldEND])){
-	  $src = "<img src='data:image/jpeg;base64,".$persons[$i][$fldICON]."' width='$cellw' heith='$cellh' style=\"border: 5px solid black;\">";
+	  $src = "<img src='data:image/jpeg;base64,".$persons[$i][$fldICON]."' width='$cellw' heith='$cellh' style=\"border-radius:20px;border:5px solid black;\">";
 	}else{
-	  $src = "<img src='data:image/jpeg;base64,".$persons[$i][$fldICON]."' width='$cellw' heith='$cellh'>";
+	  $src = "<img src='data:image/jpeg;base64,".$persons[$i][$fldICON]."' width='$cellw' heith='$cellh' style=\"border-radius:20px;\">";
 	}
 	echo $src;
       }else{
@@ -184,9 +184,9 @@ $users = _check_datauserid($user['id']);
         else if($gender=='2') {$path = "icons/Avatar64_Woman.png";}
         else {$path = "icons/Avatar64.png";}
         if(!empty($persons[$i][$fldEND])){
-	  echo "<img src='$path' alt='$name' title='$name' width='$cellw' heith='$cellh' style=\"border: 5px solid black;\">";
+	  echo "<img src='$path' alt='$name' title='$name' width='$cellw' heith='$cellh' style=\"border-radius:20px;border:5px solid black;\">";
 	}else{
-	  echo "<img src='$path' alt='$name' title='$name' width='$cellw' heith='$cellh'>";
+	  echo "<img src='$path' alt='$name' title='$name' width='$cellw' heith='$cellh' style=\"border-radius:20px;\">";
 	}
       }
 

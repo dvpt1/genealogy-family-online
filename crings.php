@@ -152,8 +152,15 @@ function DrawMenRing($I)
 
   $person = $persons[$I];
 
-  $htm = "";
+?>
+  <style>
+    div {
+      border-radius: 20px;
+    }
+  </style>
+<?
 
+  $htm = "";
   $htm .= "<div class='shadow' style='WIDTH: 235px; HEIGHT: 80px'>";
   if ($person[$fldSEX] == "1")
   {

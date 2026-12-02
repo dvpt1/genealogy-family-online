@@ -348,8 +348,15 @@ function DrawPerson($I, $X, $Y)
   global $persons;
   $person = $persons[$I];
 
-  $htm = "";
+?>
+  <style>
+    div {
+      border-radius: 20px;
+    }
+  </style>
+<?
 
+  $htm = "";
   $htm .= "<div class='shadow' style='POSITION: absolute; LEFT: ".$X."px; TOP: ".$Y."px; WIDTH: 225px; HEIGHT: 75px'>";
   if ($person[$fldSEX] == "1")
   {

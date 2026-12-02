@@ -423,8 +423,15 @@ function DrawTreeHTML($Index)
 
 //echo $person[$fldPER]."=X1==".$X1."=Y1==".$Y1."<br>";
 
-  $htm = "";
+?>
+  <style>
+    div {
+      border-radius: 20px;
+    }
+  </style>
+<?
 
+  $htm = "";
   $htm .= "<div class='shadow' style='POSITION: absolute; LEFT: ".$X1."px; TOP: ".$Y1."px; WIDTH: 235px; HEIGHT: 80px'>";
   if ($person[$fldSEX] == "1")
   {
